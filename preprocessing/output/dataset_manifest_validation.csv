@@ -1,0 +1,141 @@
+filepath,folder_asal,label,label_indonesia
+Leaf Disease Dataset/validation/Healthy/IMG_20190419_172952.jpg,Healthy,Healthy,Sehat
+Leaf Disease Dataset/validation/Healthy/IMG_20190419_173344.jpg,Healthy,Healthy,Sehat
+Leaf Disease Dataset/validation/Healthy/IMG_20190419_173904.jpg,Healthy,Healthy,Sehat
+Leaf Disease Dataset/validation/Healthy/IMG_20190419_174133.jpg,Healthy,Healthy,Sehat
+Leaf Disease Dataset/validation/Healthy/IMG_20190419_174218.jpg,Healthy,Healthy,Sehat
+Leaf Disease Dataset/validation/Healthy/IMG_20190419_174308.jpg,Healthy,Healthy,Sehat
+Leaf Disease Dataset/validation/Healthy/IMG_20190420_193425.jpg,Healthy,Healthy,Sehat
+Leaf Disease Dataset/validation/Healthy/IMG_20190420_194105.jpg,Healthy,Healthy,Sehat
+Leaf Disease Dataset/validation/Healthy/IMG_20190420_194338.jpg,Healthy,Healthy,Sehat
+Leaf Disease Dataset/validation/Healthy/IMG_20190420_200326.jpg,Healthy,Healthy,Sehat
+Leaf Disease Dataset/validation/Healthy/IMG_20190420_200436.jpg,Healthy,Healthy,Sehat
+Leaf Disease Dataset/validation/Healthy/IMG_20190420_200508.jpg,Healthy,Healthy,Sehat
+Leaf Disease Dataset/validation/Healthy/IMG_20190421_195322.jpg,Healthy,Healthy,Sehat
+Leaf Disease Dataset/validation/Healthy/IMG_20190424_125921.jpg,Healthy,Healthy,Sehat
+Leaf Disease Dataset/validation/Healthy/IMG_20190424_130047.jpg,Healthy,Healthy,Sehat
+Leaf Disease Dataset/validation/Healthy/IMG_20190424_130138.jpg,Healthy,Healthy,Sehat
+Leaf Disease Dataset/validation/Healthy/IMG_20190424_130226.jpg,Healthy,Healthy,Sehat
+Leaf Disease Dataset/validation/Healthy/IMG_20190424_130350.jpg,Healthy,Healthy,Sehat
+Leaf Disease Dataset/validation/Healthy/IMG_20190424_130430.jpg,Healthy,Healthy,Sehat
+Leaf Disease Dataset/validation/Healthy/IMG_20190424_130546.jpg,Healthy,Healthy,Sehat
+Leaf Disease Dataset/validation/Mild Bacterial blight/BACTERAILBLIGHT4_167.jpg,Mild Bacterial blight,Hawar_Daun,Hawar Daun Bakteri
+Leaf Disease Dataset/validation/Mild Bacterial blight/BACTERAILBLIGHT4_183.jpg,Mild Bacterial blight,Hawar_Daun,Hawar Daun Bakteri
+Leaf Disease Dataset/validation/Mild Bacterial blight/BACTERAILBLIGHT4_187.jpg,Mild Bacterial blight,Hawar_Daun,Hawar Daun Bakteri
+Leaf Disease Dataset/validation/Mild Bacterial blight/BACTERAILBLIGHT4_191.jpg,Mild Bacterial blight,Hawar_Daun,Hawar Daun Bakteri
+Leaf Disease Dataset/validation/Mild Bacterial blight/BACTERAILBLIGHT4_192.jpg,Mild Bacterial blight,Hawar_Daun,Hawar Daun Bakteri
+Leaf Disease Dataset/validation/Mild Bacterial blight/BACTERAILBLIGHT4_195.jpg,Mild Bacterial blight,Hawar_Daun,Hawar Daun Bakteri
+Leaf Disease Dataset/validation/Mild Bacterial blight/BACTERAILBLIGHT4_197.jpg,Mild Bacterial blight,Hawar_Daun,Hawar Daun Bakteri
+Leaf Disease Dataset/validation/Mild Bacterial blight/BACTERAILBLIGHT4_223.jpg,Mild Bacterial blight,Hawar_Daun,Hawar Daun Bakteri
+Leaf Disease Dataset/validation/Mild Bacterial blight/BACTERAILBLIGHT4_226.jpg,Mild Bacterial blight,Hawar_Daun,Hawar Daun Bakteri
+Leaf Disease Dataset/validation/Mild Bacterial blight/BACTERAILBLIGHT4_227.jpg,Mild Bacterial blight,Hawar_Daun,Hawar Daun Bakteri
+Leaf Disease Dataset/validation/Mild Bacterial blight/BACTERAILBLIGHT4_232.JPG,Mild Bacterial blight,Hawar_Daun,Hawar Daun Bakteri
+Leaf Disease Dataset/validation/Mild Bacterial blight/BACTERAILBLIGHT4_245.jpg,Mild Bacterial blight,Hawar_Daun,Hawar Daun Bakteri
+Leaf Disease Dataset/validation/Mild Bacterial blight/BACTERAILBLIGHT4_246.jpg,Mild Bacterial blight,Hawar_Daun,Hawar Daun Bakteri
+Leaf Disease Dataset/validation/Mild Bacterial blight/BACTERAILBLIGHT4_254.jpg,Mild Bacterial blight,Hawar_Daun,Hawar Daun Bakteri
+Leaf Disease Dataset/validation/Mild Bacterial blight/BACTERAILBLIGHT4_257.jpg,Mild Bacterial blight,Hawar_Daun,Hawar Daun Bakteri
+Leaf Disease Dataset/validation/Mild Bacterial blight/BACTERAILBLIGHT4_258.jpg,Mild Bacterial blight,Hawar_Daun,Hawar Daun Bakteri
+Leaf Disease Dataset/validation/Mild Bacterial blight/BACTERAILBLIGHT4_259.jpg,Mild Bacterial blight,Hawar_Daun,Hawar Daun Bakteri
+Leaf Disease Dataset/validation/Mild Bacterial blight/BACTERIALBLIGHT2_246.jpg,Mild Bacterial blight,Hawar_Daun,Hawar Daun Bakteri
+Leaf Disease Dataset/validation/Mild Bacterial blight/BACTERIALBLIGHT2_257 - Copy.jpg,Mild Bacterial blight,Hawar_Daun,Hawar Daun Bakteri
+Leaf Disease Dataset/validation/Mild Bacterial blight/BACTERIALBLIGHT2_258.jpg,Mild Bacterial blight,Hawar_Daun,Hawar Daun Bakteri
+Leaf Disease Dataset/validation/Mild Blast/BLAST9_068.JPG,Mild Blast,Blast,Blas
+Leaf Disease Dataset/validation/Mild Blast/BLAST9_081.jpg,Mild Blast,Blast,Blas
+Leaf Disease Dataset/validation/Mild Blast/BLAST9_083.jpg,Mild Blast,Blast,Blas
+Leaf Disease Dataset/validation/Mild Blast/BLAST9_085.jpg,Mild Blast,Blast,Blas
+Leaf Disease Dataset/validation/Mild Blast/BLAST9_087.jpg,Mild Blast,Blast,Blas
+Leaf Disease Dataset/validation/Mild Blast/BLAST9_089.jpg,Mild Blast,Blast,Blas
+Leaf Disease Dataset/validation/Mild Blast/BLAST9_091.jpg,Mild Blast,Blast,Blas
+Leaf Disease Dataset/validation/Mild Blast/BLAST9_093.jpg,Mild Blast,Blast,Blas
+Leaf Disease Dataset/validation/Mild Blast/BLAST9_095.jpg,Mild Blast,Blast,Blas
+Leaf Disease Dataset/validation/Mild Blast/BLAST9_097.jpg,Mild Blast,Blast,Blas
+Leaf Disease Dataset/validation/Mild Blast/BLAST9_099.jpg,Mild Blast,Blast,Blas
+Leaf Disease Dataset/validation/Mild Blast/BLAST9_107.jpg,Mild Blast,Blast,Blas
+Leaf Disease Dataset/validation/Mild Blast/BLAST9_131.jpg,Mild Blast,Blast,Blas
+Leaf Disease Dataset/validation/Mild Blast/BLAST9_134.jpg,Mild Blast,Blast,Blas
+Leaf Disease Dataset/validation/Mild Blast/BLAST9_136.JPG,Mild Blast,Blast,Blas
+Leaf Disease Dataset/validation/Mild Blast/BLAST9_143.JPG,Mild Blast,Blast,Blas
+Leaf Disease Dataset/validation/Mild Blast/BLAST9_144.JPG,Mild Blast,Blast,Blas
+Leaf Disease Dataset/validation/Mild Blast/BLAST9_146.JPG,Mild Blast,Blast,Blas
+Leaf Disease Dataset/validation/Mild Blast/BLAST9_147.JPG,Mild Blast,Blast,Blas
+Leaf Disease Dataset/validation/Mild Blast/BLAST9_160.jpg,Mild Blast,Blast,Blas
+Leaf Disease Dataset/validation/Mild Tungro/TUNGRO5_138.JPG,Mild Tungro,Tungro,Tungro
+Leaf Disease Dataset/validation/Mild Tungro/TUNGRO5_148.JPG,Mild Tungro,Tungro,Tungro
+Leaf Disease Dataset/validation/Mild Tungro/TUNGRO5_149.JPG,Mild Tungro,Tungro,Tungro
+Leaf Disease Dataset/validation/Mild Tungro/TUNGRO5_150.JPG,Mild Tungro,Tungro,Tungro
+Leaf Disease Dataset/validation/Mild Tungro/TUNGRO5_167.JPG,Mild Tungro,Tungro,Tungro
+Leaf Disease Dataset/validation/Mild Tungro/TUNGRO5_168.JPG,Mild Tungro,Tungro,Tungro
+Leaf Disease Dataset/validation/Mild Tungro/TUNGRO5_169.JPG,Mild Tungro,Tungro,Tungro
+Leaf Disease Dataset/validation/Mild Tungro/TUNGRO5_170.JPG,Mild Tungro,Tungro,Tungro
+Leaf Disease Dataset/validation/Mild Tungro/TUNGRO5_171.JPG,Mild Tungro,Tungro,Tungro
+Leaf Disease Dataset/validation/Mild Tungro/TUNGRO5_172.JPG,Mild Tungro,Tungro,Tungro
+Leaf Disease Dataset/validation/Mild Tungro/TUNGRO5_173.JPG,Mild Tungro,Tungro,Tungro
+Leaf Disease Dataset/validation/Mild Tungro/TUNGRO5_174.JPG,Mild Tungro,Tungro,Tungro
+Leaf Disease Dataset/validation/Mild Tungro/TUNGRO5_175.JPG,Mild Tungro,Tungro,Tungro
+Leaf Disease Dataset/validation/Mild Tungro/TUNGRO5_176.JPG,Mild Tungro,Tungro,Tungro
+Leaf Disease Dataset/validation/Mild Tungro/TUNGRO5_181.JPG,Mild Tungro,Tungro,Tungro
+Leaf Disease Dataset/validation/Mild Tungro/TUNGRO5_182.JPG,Mild Tungro,Tungro,Tungro
+Leaf Disease Dataset/validation/Mild Tungro/TUNGRO5_185.JPG,Mild Tungro,Tungro,Tungro
+Leaf Disease Dataset/validation/Mild Tungro/TUNGRO5_186.JPG,Mild Tungro,Tungro,Tungro
+Leaf Disease Dataset/validation/Mild Tungro/TUNGRO5_187.JPG,Mild Tungro,Tungro,Tungro
+Leaf Disease Dataset/validation/Mild Tungro/TUNGRO5_188.JPG,Mild Tungro,Tungro,Tungro
+Leaf Disease Dataset/validation/Severe Bacterial blight/BACTERIALBLIGHT2_189.jpg,Severe Bacterial blight,Hawar_Daun,Hawar Daun Bakteri
+Leaf Disease Dataset/validation/Severe Bacterial blight/BACTERIALBLIGHT2_190.jpg,Severe Bacterial blight,Hawar_Daun,Hawar Daun Bakteri
+Leaf Disease Dataset/validation/Severe Bacterial blight/BACTERIALBLIGHT2_194.jpg,Severe Bacterial blight,Hawar_Daun,Hawar Daun Bakteri
+Leaf Disease Dataset/validation/Severe Bacterial blight/BACTERIALBLIGHT2_198.jpg,Severe Bacterial blight,Hawar_Daun,Hawar Daun Bakteri
+Leaf Disease Dataset/validation/Severe Bacterial blight/BACTERIALBLIGHT2_199.jpg,Severe Bacterial blight,Hawar_Daun,Hawar Daun Bakteri
+Leaf Disease Dataset/validation/Severe Bacterial blight/BACTERIALBLIGHT2_203.JPG,Severe Bacterial blight,Hawar_Daun,Hawar Daun Bakteri
+Leaf Disease Dataset/validation/Severe Bacterial blight/BACTERIALBLIGHT2_204.JPG,Severe Bacterial blight,Hawar_Daun,Hawar Daun Bakteri
+Leaf Disease Dataset/validation/Severe Bacterial blight/BACTERIALBLIGHT2_206.JPG,Severe Bacterial blight,Hawar_Daun,Hawar Daun Bakteri
+Leaf Disease Dataset/validation/Severe Bacterial blight/BACTERIALBLIGHT2_213.jpg,Severe Bacterial blight,Hawar_Daun,Hawar Daun Bakteri
+Leaf Disease Dataset/validation/Severe Bacterial blight/BACTERIALBLIGHT2_214.jpg,Severe Bacterial blight,Hawar_Daun,Hawar Daun Bakteri
+Leaf Disease Dataset/validation/Severe Bacterial blight/BACTERIALBLIGHT2_235 - Copy.JPG,Severe Bacterial blight,Hawar_Daun,Hawar Daun Bakteri
+Leaf Disease Dataset/validation/Severe Bacterial blight/BACTERIALBLIGHT2_235.JPG,Severe Bacterial blight,Hawar_Daun,Hawar Daun Bakteri
+Leaf Disease Dataset/validation/Severe Bacterial blight/BACTERIALBLIGHT2_236.JPG,Severe Bacterial blight,Hawar_Daun,Hawar Daun Bakteri
+Leaf Disease Dataset/validation/Severe Bacterial blight/BACTERIALBLIGHT2_237.JPG,Severe Bacterial blight,Hawar_Daun,Hawar Daun Bakteri
+Leaf Disease Dataset/validation/Severe Bacterial blight/BACTERIALBLIGHT2_238.JPG,Severe Bacterial blight,Hawar_Daun,Hawar Daun Bakteri
+Leaf Disease Dataset/validation/Severe Bacterial blight/BACTERIALBLIGHT2_239.JPG,Severe Bacterial blight,Hawar_Daun,Hawar Daun Bakteri
+Leaf Disease Dataset/validation/Severe Bacterial blight/BACTERIALBLIGHT2_242.JPG,Severe Bacterial blight,Hawar_Daun,Hawar Daun Bakteri
+Leaf Disease Dataset/validation/Severe Bacterial blight/BACTERIALBLIGHT2_243.JPG,Severe Bacterial blight,Hawar_Daun,Hawar Daun Bakteri
+Leaf Disease Dataset/validation/Severe Bacterial blight/BACTERIALBLIGHT2_244.jpg,Severe Bacterial blight,Hawar_Daun,Hawar Daun Bakteri
+Leaf Disease Dataset/validation/Severe Bacterial blight/BACTERIALBLIGHT2_248.jpg,Severe Bacterial blight,Hawar_Daun,Hawar Daun Bakteri
+Leaf Disease Dataset/validation/Severe Blast/BLAST1_008.jpg,Severe Blast,Blast,Blas
+Leaf Disease Dataset/validation/Severe Blast/BLAST1_010.jpg,Severe Blast,Blast,Blas
+Leaf Disease Dataset/validation/Severe Blast/BLAST1_012.jpg,Severe Blast,Blast,Blas
+Leaf Disease Dataset/validation/Severe Blast/BLAST1_014.jpg,Severe Blast,Blast,Blas
+Leaf Disease Dataset/validation/Severe Blast/BLAST1_016.jpg,Severe Blast,Blast,Blas
+Leaf Disease Dataset/validation/Severe Blast/BLAST1_018.jpg,Severe Blast,Blast,Blas
+Leaf Disease Dataset/validation/Severe Blast/BLAST1_020.jpg,Severe Blast,Blast,Blas
+Leaf Disease Dataset/validation/Severe Blast/BLAST1_022.jpg,Severe Blast,Blast,Blas
+Leaf Disease Dataset/validation/Severe Blast/BLAST1_024.jpg,Severe Blast,Blast,Blas
+Leaf Disease Dataset/validation/Severe Blast/BLAST1_033.JPG,Severe Blast,Blast,Blas
+Leaf Disease Dataset/validation/Severe Blast/BLAST1_034.jpg,Severe Blast,Blast,Blas
+Leaf Disease Dataset/validation/Severe Blast/BLAST1_035.JPG,Severe Blast,Blast,Blas
+Leaf Disease Dataset/validation/Severe Blast/BLAST1_036.jpg,Severe Blast,Blast,Blas
+Leaf Disease Dataset/validation/Severe Blast/BLAST1_037.JPG,Severe Blast,Blast,Blas
+Leaf Disease Dataset/validation/Severe Blast/BLAST1_038.jpg,Severe Blast,Blast,Blas
+Leaf Disease Dataset/validation/Severe Blast/BLAST1_039.JPG,Severe Blast,Blast,Blas
+Leaf Disease Dataset/validation/Severe Blast/BLAST1_040.jpg,Severe Blast,Blast,Blas
+Leaf Disease Dataset/validation/Severe Blast/BLAST1_041.JPG,Severe Blast,Blast,Blas
+Leaf Disease Dataset/validation/Severe Blast/BLAST1_042.jpg,Severe Blast,Blast,Blas
+Leaf Disease Dataset/validation/Severe Blast/BLAST1_043.JPG,Severe Blast,Blast,Blas
+Leaf Disease Dataset/validation/Severe Tungro/TUNGRO5_105.jpg,Severe Tungro,Tungro,Tungro
+Leaf Disease Dataset/validation/Severe Tungro/TUNGRO5_106.jpg,Severe Tungro,Tungro,Tungro
+Leaf Disease Dataset/validation/Severe Tungro/TUNGRO5_107.jpg,Severe Tungro,Tungro,Tungro
+Leaf Disease Dataset/validation/Severe Tungro/TUNGRO5_110.jpg,Severe Tungro,Tungro,Tungro
+Leaf Disease Dataset/validation/Severe Tungro/TUNGRO5_115.jpg,Severe Tungro,Tungro,Tungro
+Leaf Disease Dataset/validation/Severe Tungro/TUNGRO5_116.jpg,Severe Tungro,Tungro,Tungro
+Leaf Disease Dataset/validation/Severe Tungro/TUNGRO5_156.jpg,Severe Tungro,Tungro,Tungro
+Leaf Disease Dataset/validation/Severe Tungro/TUNGRO5_157.jpg,Severe Tungro,Tungro,Tungro
+Leaf Disease Dataset/validation/Severe Tungro/TUNGRO5_158.jpg,Severe Tungro,Tungro,Tungro
+Leaf Disease Dataset/validation/Severe Tungro/TUNGRO5_161.jpg,Severe Tungro,Tungro,Tungro
+Leaf Disease Dataset/validation/Severe Tungro/TUNGRO5_162.jpg,Severe Tungro,Tungro,Tungro
+Leaf Disease Dataset/validation/Severe Tungro/TUNGRO5_164.jpg,Severe Tungro,Tungro,Tungro
+Leaf Disease Dataset/validation/Severe Tungro/TUNGRO5_165.jpg,Severe Tungro,Tungro,Tungro
+Leaf Disease Dataset/validation/Severe Tungro/TUNGRO5_166.jpg,Severe Tungro,Tungro,Tungro
+Leaf Disease Dataset/validation/Severe Tungro/TUNGRO5_59.jpg,Severe Tungro,Tungro,Tungro
+Leaf Disease Dataset/validation/Severe Tungro/TUNGRO5_60.jpg,Severe Tungro,Tungro,Tungro
+Leaf Disease Dataset/validation/Severe Tungro/TUNGRO5_63.jpg,Severe Tungro,Tungro,Tungro
+Leaf Disease Dataset/validation/Severe Tungro/TUNGRO5_64.jpg,Severe Tungro,Tungro,Tungro
+Leaf Disease Dataset/validation/Severe Tungro/TUNGRO5_65.jpg,Severe Tungro,Tungro,Tungro
+Leaf Disease Dataset/validation/Severe Tungro/TUNGRO5_78.JPG,Severe Tungro,Tungro,Tungro

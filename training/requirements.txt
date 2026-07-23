@@ -1,0 +1,8 @@
+scikit-learn==1.4.2
+scikit-image==0.22.0
+pandas==2.2.2
+matplotlib==3.7.5
+seaborn==0.13.2
+joblib==1.4.2
+numpy<2
+Pillow==10.3.0
